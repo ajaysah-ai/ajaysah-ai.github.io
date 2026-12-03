@@ -214,7 +214,7 @@ window.SITE_DATA = {
     subtitle: "Ajay's AI assistant",
     // Your website stays on GitHub Pages. Priyanka's brain runs on Vercel.
     // After you deploy on Vercel, paste its address here, e.g. https://ajaysah-ai.vercel.app/api/chat
-    endpoint: "https://PASTE-YOUR-VERCEL-URL.vercel.app/api/chat",
+    endpoint: "https://ajaysah-aigithubio.vercel.app/api/chat",
     placeholder: "Ask about Ajay's work...",
     greeting: "Hi! I am Priyanka, Ajay's AI assistant. I can tell you about his services, skills and projects. What would you like to know?",
     suggestions: ["What services does Ajay offer?", "What are his skills?", "Tell me about his projects", "How can I contact him?"]
